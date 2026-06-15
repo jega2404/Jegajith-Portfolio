@@ -1,0 +1,109 @@
+.resume-cta-section {
+  position: relative;
+  background-color: var(--bg-secondary);
+}
+
+.resume-cta-card {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 4.5rem 3rem;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+
+/* Glowing background blobs */
+.cta-glow-blob {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.15;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.cta-glow-primary {
+  background: var(--primary);
+  top: -80px;
+  left: -80px;
+  animation: float 8s ease-in-out infinite;
+}
+
+.cta-glow-secondary {
+  background: var(--secondary);
+  bottom: -80px;
+  right: -80px;
+  animation: float 10s ease-in-out infinite alternate;
+}
+
+.resume-cta-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.cta-icon-badge {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  background: rgba(56, 189, 248, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  box-shadow: 0 4px 15px rgba(56, 189, 248, 0.15);
+  margin-bottom: 0.5rem;
+  animation: float 5s ease-in-out infinite;
+}
+
+.resume-cta-card:hover .cta-icon-badge {
+  color: var(--secondary);
+  border-color: rgba(139, 92, 246, 0.3);
+  background: rgba(139, 92, 246, 0.1);
+  box-shadow: var(--shadow-glow-secondary);
+}
+
+.cta-heading {
+  font-size: 2.4rem;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.cta-text {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  max-width: 580px;
+  line-height: 1.7;
+}
+
+.cta-btn {
+  padding: 0.95rem 2.2rem;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN
+   ========================================================================== */
+
+@media (max-width: 768px) {
+  .resume-cta-card {
+    padding: 3rem 1.5rem;
+  }
+
+  .cta-heading {
+    font-size: 1.8rem;
+  }
+
+  .cta-text {
+    font-size: 0.95rem;
+  }
+}

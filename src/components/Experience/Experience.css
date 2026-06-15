@@ -1,0 +1,210 @@
+.experience-section {
+  position: relative;
+  background-color: var(--bg-primary);
+}
+
+.experience-timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding-left: 3rem; /* Leave space for left vertical line */
+  border-left: 2px solid rgba(56, 189, 248, 0.2);
+}
+
+.experience-item-wrapper {
+  position: relative;
+  margin-bottom: 3rem;
+}
+
+.experience-item-wrapper:last-child {
+  margin-bottom: 0;
+}
+
+/* Timeline Node */
+.exp-node {
+  position: absolute;
+  left: -4.1rem; /* center precisely over the 2px border */
+  top: 1.5rem;
+  z-index: 10;
+}
+
+.exp-icon-circle {
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  background: var(--bg-card-solid);
+  border: 2px solid var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  font-size: 1rem;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.2);
+  transition: all var(--transition-normal);
+}
+
+.experience-item-wrapper:hover .exp-icon-circle {
+  background: var(--primary);
+  color: var(--bg-primary);
+  box-shadow: var(--shadow-glow-primary);
+  transform: scale(1.1);
+}
+
+/* Card Styling */
+.exp-card {
+  padding: 2.5rem;
+  width: 100%;
+}
+
+.exp-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  border-bottom: 1px solid var(--border-glass);
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.role-company-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.exp-role {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+
+.exp-company {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.exp-meta-badges {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.exp-meta-badges .badge {
+  font-size: 0.85rem;
+  padding: 0.45rem 0.9rem;
+}
+
+/* Body & Responsibilities */
+.exp-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.responsibilities-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.responsibilities-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  list-style: none;
+}
+
+.resp-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+}
+
+.resp-icon {
+  color: var(--primary);
+  font-size: 1rem;
+  margin-top: 0.2rem;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.experience-item-wrapper:hover .resp-icon {
+  color: var(--secondary);
+}
+
+.resp-text {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN
+   ========================================================================== */
+
+@media (max-width: 768px) {
+  .experience-timeline {
+    padding-left: 2rem;
+  }
+  
+  .exp-node {
+    left: -3.1rem;
+  }
+
+  .exp-card {
+    padding: 1.8rem;
+  }
+  
+  .exp-role {
+    font-size: 1.3rem;
+  }
+  
+  .exp-company {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .experience-timeline {
+    padding-left: 1.5rem;
+  }
+
+  .exp-node {
+    left: -2.6rem;
+  }
+  
+  .exp-icon-circle {
+    width: 2rem;
+    height: 2rem;
+    font-size: 0.85rem;
+  }
+
+  .exp-card {
+    padding: 1.2rem;
+  }
+
+  .exp-card-header {
+    gap: 1rem;
+  }
+
+  .exp-meta-badges {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.5rem;
+  }
+  
+  .exp-meta-badges .badge {
+    width: fit-content;
+  }
+  
+  .resp-item {
+    gap: 0.6rem;
+  }
+  
+  .resp-text {
+    font-size: 0.9rem;
+  }
+}
